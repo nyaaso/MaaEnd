@@ -9,8 +9,8 @@
             117
         ],
         "expected": [
-            "BAKER"
-            // @i18n-skip
+            "BAKER",
+            "Baker"
         ]
     }
 }

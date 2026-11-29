@@ -3,6 +3,7 @@
     "autodelivery.focus.depot_resolved": "🚛 저장고 노드 인식: %s",
     "autodelivery.focus.depot_zipline_required": "🚛 <span style=\"color: red; font-weight: bold;\">저장고 노드 %s은(는) 집라인으로만 갈 수 있습니다</span>. 지금은 집라인 사용이 꺼져 있어 걸어서 갈 수 없습니다. 작업 옵션에서 '배송 시 집라인 우선 사용'을 켠 뒤 다시 시도하세요.",
     "autodelivery.focus.destination_resolved": "🚛 배송 목적지 식별: %s",
+    "autodelivery.focus.destination_zipline_nav_failed": "🚛 <span style=\"color: red; font-weight: bold;\">배송 대상 %s에는 집라인으로만 갈 수 있는데 경로 탐색에 실패했습니다</span>. 목표로 가는 집라인이 설치되어 있는지 확인하고 「🚡 집라인 좌표 불러오기/업데이트」를 실행한 뒤 다시 시도하세요",
     "autodelivery.focus.destination_zipline_required": "🚛 <span style=\"color: red; font-weight: bold;\">배송 목적지 %s은(는) 집라인으로만 갈 수 있습니다</span>. 지금은 집라인 사용이 꺼져 있어 걸어서 배송할 수 없습니다. 작업 옵션에서 '배송 시 집라인 우선 사용'을 켠 뒤 다시 시도하세요.",
     "autoecofarm.crossed_center": "지나치게 당겨진 것을 감지해 당김 비율을 자동으로 낮춥니다",
     "autoecofarm.interruptible_sleep_done.completed": "대기 완료",

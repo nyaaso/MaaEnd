@@ -887,7 +887,7 @@
                     "Insufficient Sanity",
                     "理性が不足しているため",
                     "현재\\s*이성이\\s*부족해",
-                    "// @i18n-skip"
+                    "이성\\s*부족"
                 ]
             },
             "GrayCancelButton"
@@ -918,7 +918,7 @@
                     "Insufficient Sanity",
                     "理性が不足しているため",
                     "현재\\s*이성이\\s*부족해",
-                    "// @i18n-skip"
+                    "이성\\s*부족"
                 ]
             },
             "GrayCancelButton"

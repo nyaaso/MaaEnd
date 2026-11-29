@@ -105,7 +105,6 @@
                     318
                 ],
                 "expected": [
-                    // @i18n-skip
                     "暂时离开",
                     "暫時離開",
                     "(?i)Leave\\s*for\\s*now",
@@ -124,8 +123,16 @@
         },
         "pre_wait_freezes": 300,
         "action": {
-            "type": "Click",
-            "param": {}
+            "type": "Custom",
+            "param": {
+                "custom_action": "RepeatUntilFoundAction",
+                "custom_action_param": {
+                    "action": "Click",
+                    "wait_nodes": [
+                        "InWorld"
+                    ]
+                }
+            }
         }
     },
     "GiftOperatorClearHitCount": {

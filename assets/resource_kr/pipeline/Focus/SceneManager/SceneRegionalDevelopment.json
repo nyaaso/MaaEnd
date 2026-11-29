@@ -18,5 +18,10 @@
         "focus": {
             "Node.Recognition.Succeeded": "환경 관측 메뉴가 해금되지 않았습니다"
         }
+    },
+    "__ScenePrivateMenuRegionalDevelopmentWulingExclusionZoneRebuildingLocked": {
+        "focus": {
+            "Node.Recognition.Succeeded": "금지 구역 재건 메뉴가 해금되지 않았습니다"
+        }
     }
 }
