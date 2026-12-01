@@ -1,0 +1,77 @@
+{
+    "AutoSellSlideP100": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 100%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP90": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 90%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP80": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 80%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP70": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 70%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP60": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 60%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP50": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 50%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP40": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 40%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP30": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 30%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP20": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 20%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP10": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 10%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP5": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 5%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideP1": {
+        "focus": {
+            "Node.Action.Succeeded": "재고의 1%로 판매 수량을 조정합니다"
+        }
+    },
+    "AutoSellSlideOne": {
+        "focus": {
+            "Node.Action.Succeeded": "남은 관리권이 한 단계에 못 미쳐 1개만 판매합니다"
+        }
+    },
+    "AutoSellSlideNoRoom": {
+        "focus": {
+            "Node.Recognition.Succeeded": "남은 관리권이 부족해 이 지역 판매를 종료합니다"
+        }
+    },
+    "AutoSellSlideSkip": {
+        "focus": {
+            "Node.Recognition.Succeeded": "단계별 수량을 읽지 못해 이 물자를 건너뜁니다"
+        }
+    }
+}

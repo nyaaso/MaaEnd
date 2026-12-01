@@ -12,12 +12,12 @@
     },
     "AutoSellTicketValleyIVOverflow": {
         "focus": {
-            "Node.Recognition.Succeeded": "4번 협곡 관리권이 기준을 넘었습니다"
+            "Node.Recognition.Succeeded": "4번 협곡 관리권이 상한에 도달했습니다"
         }
     },
     "AutoSellTicketWulingOverflow": {
         "focus": {
-            "Node.Recognition.Succeeded": "무릉 관리권이 기준을 넘었습니다"
+            "Node.Recognition.Succeeded": "무릉 관리권이 상한에 도달했습니다"
         }
     }
 }
