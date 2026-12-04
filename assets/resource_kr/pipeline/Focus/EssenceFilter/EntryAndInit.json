@@ -1,14 +1,4 @@
 {
-    "EssenceFilterInit": {
-        "focus": {
-            "Node.Action.Succeeded": "초기화를 마쳤습니다"
-        }
-    },
-    "EssenceFilterInventoryInit": {
-        "focus": {
-            "Node.Action.Succeeded": "초기화를 마쳤습니다"
-        }
-    },
     "EssenceFilterFinish": {
         "focus": {
             "Node.Action.Succeeded": "작업을 완료했습니다"

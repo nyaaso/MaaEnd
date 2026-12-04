@@ -1,0 +1,24 @@
+{
+    // 원본은 게임 언어 자동 판별을 없애고 기본값을 简中으로 두었으므로(#7680), 한국어 클라이언트에서는 KR 로 지정한다
+    "EssenceFilterInit": {
+        "focus": {
+            "Node.Action.Succeeded": "초기화를 마쳤습니다"
+        },
+        "attach": {
+            "input_language": "KR"
+        }
+    },
+    "EssenceFilterInventoryInit": {
+        "focus": {
+            "Node.Action.Succeeded": "초기화를 마쳤습니다"
+        },
+        "attach": {
+            "input_language": "KR"
+        }
+    },
+    "EssenceFilterAfterBattleInit": {
+        "attach": {
+            "input_language": "KR"
+        }
+    }
+}

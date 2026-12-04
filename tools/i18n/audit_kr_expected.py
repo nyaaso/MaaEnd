@@ -29,9 +29,6 @@ KANA = re.compile(r"[぀-ヿ]")
 # 한국어를 넣지 않는 것이 맞는 노드(언어 감지·중국 전용·실행 중 주입 등)
 IGNORE = {
     "__SceneImageCheckLanguageSuccess",
-    "__EssenceFilterDetectLangCN",
-    "__EssenceFilterDetectLangTC",
-    "__EssenceFilterDetectLangJP",
     "AutoMissionDialogRecognition",
     "AutoMissionInteractRecognition",
     "AutoMissionTrackTargetRecognition",
