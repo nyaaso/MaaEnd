@@ -1,4 +1,9 @@
 {
+    "VisitFriendsQuickVisitUnavailable": {
+        "focus": {
+            "Node.Recognition.Succeeded": "「다음 친구 바로 방문」을 쓸 수 없어 방문을 마칩니다"
+        }
+    },
     "VisitFriendsShipEnterStockRedistribution": {
         "focus": {
             "Node.Action.Starting": "물자 관리 단말기로 걸어가는 중입니다",
