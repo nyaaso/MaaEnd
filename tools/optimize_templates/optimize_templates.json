@@ -379,8 +379,6 @@
     "resource/image/GiftOperator/YellowSelect2": "3341d20f4dca40e208cd790ea8320090d309c00911a5301d642d5c89f01b208a",
     "resource/image/GiftOperator/Leave": "8f9519ffa15a090d9dfec34bbbf65936e1b6cd091ef82e5c5da1f29e870f92ba",
     "resource/image/AutoEssence/FactoryDeviceDialog": "8d0ba84358c1c2988ac140831f876b296858910dcca003868b19edc519a7aa52",
-    "resource/image/Baker/BakerIcon2": "6a9ecba80bb204ba4ab9ff8775b9ac18f72e2b83e5a1f03565d4da20f69ee056",
-    "resource/image/Baker/BakerIcon": "5fd0af976a911530bde35ddce6129e6b158941583ff750236b9b8d349f4d44d5",
     "resource/image/MapLocator/Wuling/Lv003Tier296": "cff1d40c390a4b5734073fd81be91b9f208f83c9a538605b028d1aaba80be455",
     "resource/image/MapLocator/Wuling/Lv003Tier297": "11b3064d672982a012c5ca0ad9d909dd139d8d86ec7d5c17c394c9ccaec06c58",
     "resource/image/MapLocator/Wuling/Lv003Tier294": "b4a4f6c7c174ad3b09976a58fa24d78b6da6807b880cb481921e38d9e4551e7f",
@@ -2809,5 +2807,9 @@
     "resource/image/SceneManager/DeviceList": "11c8229cc48e8d6faae28248128e1a571e4fffc0c6ff1e3c00bb11406c18427f",
     "resource/image/SceneManager/Depot/Main/BackpackIcon": "41657641de8a3c8e63a4d1a16497914ee23bf37eddf42d9ce9c712fade096545",
     "resource/image/SceneManager/Depot/Main/HeaderValleyIV": "9d9a3b04be5e893be74b91c8b2c8bb160722b2bc1d597a18bdfd8305e070e33f",
-    "resource/image/SceneManager/Depot/Main/HeaderWuling": "dc55b7124f7783afd0f7906032a26a9c0c44cc07fc46dc64e8e0e9e0ee9ad252"
+    "resource/image/SceneManager/Depot/Main/HeaderWuling": "dc55b7124f7783afd0f7906032a26a9c0c44cc07fc46dc64e8e0e9e0ee9ad252",
+    "resource/image/SceneManager/MapRareMineralArea": "731b49479966aecfb72c8daa807065788d9b50024cacd4a4eb30295bc427cd5f",
+    "resource/image/SceneManager/MapRareCollectArea": "a2422f59fef9e3a8efda644111206b78dd43c6545f480c51d2261e32d360b7aa",
+    "resource/image/AutoCollect/RareMineralListEntry": "584e71cc6fbbd4f92c7df6cd5a21c54ea99639290f59e623c187c1a25af4d10b",
+    "resource/image/AutoCollect/RareCollectListEntry": "e379dbfd9e61534c7110d2abba054205294e3f95956fa37a20c33339231de55d"
 }
