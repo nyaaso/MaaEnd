@@ -2199,7 +2199,6 @@
     "option.Zipline.description": "경로를 찾을 때 집라인을 타러 돌아갈지 정합니다.",
     "option.Zipline.label": "집라인",
     "option.ZiplineImportClearLogin.label": "다른 계정 불러오기",
-    "option.ZiplineImportExportMobile.label": "모바일 버전으로 내보내기",
     "option.ZiplineImportRegion.cases.Auto.label": "자동 감지",
     "option.ZiplineImportRegion.cases.CN.label": "중국 서버(Skland)",
     "option.ZiplineImportRegion.cases.Global.label": "글로벌 서버(SKPORT)",
