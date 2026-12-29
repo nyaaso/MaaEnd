@@ -61,6 +61,7 @@
                 "expected": [
                     "战绩回顾",
                     "戰績回顧",
+                    "(?i)Battle Review",
                     "전적\\s*보기"
                 ]
             }
