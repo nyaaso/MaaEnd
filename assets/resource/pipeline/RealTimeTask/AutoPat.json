@@ -50,7 +50,7 @@
             "RealTimeFakeTrue"
         ],
         "focus": {
-            "Node.Action.Succeeded": "拍一拍"
+            "Node.Action.Succeeded": "$task.RealTimeTask.focus.pat"
         }
     }
 }

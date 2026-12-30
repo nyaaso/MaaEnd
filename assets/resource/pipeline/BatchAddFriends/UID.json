@@ -220,7 +220,7 @@
             "BatchAddFriendsUIDLoopTop"
         ],
         "focus": {
-            "Node.Recognition.Succeeded": "UID 不存在，尝试下一个"
+            "Node.Recognition.Succeeded": "$task.BatchAddFriends.focus.uid_not_found"
         }
     },
     "BatchAddFriendsSearchEmptyResult": {
@@ -254,7 +254,7 @@
             "BatchAddFriendsUIDLoopTop"
         ],
         "focus": {
-            "Node.Recognition.Succeeded": "未搜索到相关玩家"
+            "Node.Recognition.Succeeded": "$task.BatchAddFriends.focus.no_results"
         }
     },
     "BatchAddFriendsUIDInit": {

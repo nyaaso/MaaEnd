@@ -34,7 +34,7 @@
             "BatchUseDetectorConfirmWulingDetectorName"
         ],
         "focus": {
-            "Node.Action.Starting": "寻找武陵探物器"
+            "Node.Action.Starting": "$task.BatchUseDetector.focus.find_WulingDetector"
         }
     },
     "BatchUseDetectorConfirmWulingDetectorName": {
@@ -57,7 +57,7 @@
             "BatchUseDetectorFinished"
         ],
         "focus": {
-            "Node.Action.Starting": "确认武陵探物器名称"
+            "Node.Action.Starting": "$task.BatchUseDetector.focus.confirm_WulingDetector"
         }
     },
     "BatchUseDetectorFindWulingCompass": {
@@ -81,7 +81,7 @@
             "BatchUseDetectorConfirmWulingCompassName"
         ],
         "focus": {
-            "Node.Action.Starting": "寻找武陵武陵罗盘"
+            "Node.Action.Starting": "$task.BatchUseDetector.focus.find_WulingCompass"
         }
     },
     "BatchUseDetectorConfirmWulingCompassName": {
@@ -104,7 +104,7 @@
             "BatchUseDetectorFinished"
         ],
         "focus": {
-            "Node.Action.Starting": "确认武陵罗盘名称"
+            "Node.Action.Starting": "$task.BatchUseDetector.focus.confirm_WulingCompass"
         }
     }
 }

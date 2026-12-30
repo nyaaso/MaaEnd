@@ -1453,7 +1453,7 @@
             "__ScenePrivateAnyEnterMenuValuablesWaitExpired"
         ],
         "focus": {
-            "Node.PipelineNode.Failed": "从菜单列表进入贵重品库菜单失败"
+            "Node.PipelineNode.Failed": "$task.SceneManager.focus.open_valuables_failed"
         }
     },
     "__ScenePrivateWorldEnterMenuValuablesClick": {
@@ -1494,7 +1494,7 @@
             "__ScenePrivateAnyEnterMenuValuablesWaitExpired"
         ],
         "focus": {
-            "Node.PipelineNode.Failed": "进入贵重品库菜单失败"
+            "Node.PipelineNode.Failed": "$task.SceneManager.focus.valuables_entry_failed"
         }
     },
     "__ScenePrivateValuablesItemsExpired": {
@@ -3609,7 +3609,7 @@
             "__ScenePrivateAnyEnterMenuShopSuccess"
         ],
         "focus": {
-            "Node.PipelineNode.Failed": "从菜单列表进入商店菜单失败"
+            "Node.PipelineNode.Failed": "$task.SceneManager.focus.open_shop_failed"
         }
     },
     "__ScenePrivateWorldEnterMenuEntryShopClick": {
@@ -3648,7 +3648,7 @@
             "__ScenePrivateAnyEnterMenuShopSuccess"
         ],
         "focus": {
-            "Node.PipelineNode.Failed": "进入商店菜单失败"
+            "Node.PipelineNode.Failed": "$task.SceneManager.focus.shop_entry_failed"
         }
     },
     "__ScenePrivateAnyEnterMenuShopSuccess": {

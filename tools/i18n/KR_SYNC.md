@@ -56,6 +56,7 @@ tools/i18n/kr_upstream_sync.sh apply ../eftr/i18n
 
 - `append_kr_expected.py`: 언어표로 새 OCR 노드에 한국어 expected 추가, 한국어 항목 공백을 `\s*` 로 보정
 - `gen_kr_focus.py`: 중국어로 직접 적힌 focus 를 `resource_kr/pipeline/Focus` 에 한국어로 덮어씀
+  - 2026-12 원본이 focus 를 모두 `$task.*.focus.*` 키로 바꿔 지금은 덮어쓸 노드가 없음(번역은 `ko_kr.json`). 「더 이상 쓰이지 않는 번역」은 정상
   - 「번역 누락」이 나오면 `tools/i18n/kr_focus_translations.json` 에 번역을 추가하고 다시 실행
 - `audit_kr_expected.py`: 한국어가 없거나 일부 빠진 OCR 노드 보고
   - 게임 한국어 원문(언어표 KR)에 맞춰 expected 에 직접 추가. 의도적 제외면 `IGNORE` 에 등록

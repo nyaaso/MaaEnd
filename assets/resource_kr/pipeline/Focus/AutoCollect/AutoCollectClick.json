@@ -1,7 +1,0 @@
-{
-    "AutoCollectClick": {
-        "focus": {
-            "Node.Recognition.Succeeded": "채집물을 인식했습니다"
-        }
-    }
-}

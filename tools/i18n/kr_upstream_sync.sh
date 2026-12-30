@@ -67,7 +67,10 @@ apply)
         # shellcheck disable=SC2086
         pnpm exec prettier --write $changed >/dev/null || rc=30
     fi
-    pnpm exec prettier --write assets/resource_kr/pipeline/Focus >/dev/null || rc=30
+    # 원본이 focus 를 모두 "$키" 로 바꾸면 Focus 폴더가 비어 사라질 수 있다
+    if [ -d assets/resource_kr/pipeline/Focus ] && [ -n "$(find assets/resource_kr/pipeline/Focus -name '*.json' -print -quit)" ]; then
+        pnpm exec prettier --write assets/resource_kr/pipeline/Focus >/dev/null || rc=30
+    fi
     uv run tools/validate_schema.py --resource-dirs assets/resource \
         --overlay-dirs assets/resource_adb/pipeline assets/resource_cloud/pipeline assets/resource_cloud_web/pipeline assets/resource_linux/pipeline \
         assets/resource_macos/pipeline assets/resource_kr/pipeline \
