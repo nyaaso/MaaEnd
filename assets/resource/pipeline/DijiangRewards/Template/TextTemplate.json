@@ -257,7 +257,7 @@
                 "roi_offset": [
                     -125,
                     -31,
-                    95,
+                    150,
                     67
                 ],
                 "expected": [
@@ -408,9 +408,12 @@
                     303,
                     157
                 ],
+                // OCR splits the two-line English label "Production Assist" into separate boxes.
                 "expected": [
                     "生产助力",
-                    "생산\\s*지원"
+                    "생산\\s*지원",
+                    "(?i)Production\\s*Assist",
+                    "(?i)^Assist$"
                 ]
             }
         }
@@ -429,7 +432,8 @@
                 ],
                 "expected": [
                     "制造舱",
-                    "제조실"
+                    "제조실",
+                    "(?i)MFG\\s*Cabin"
                 ]
             }
         }

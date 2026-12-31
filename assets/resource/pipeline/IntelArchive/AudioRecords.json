@@ -29,7 +29,8 @@
         ],
         "expected": [
             "多媒体",
-            "멀티미디어"
+            "멀티미디어",
+            "(?i)Multimedia"
         ],
         "pre_delay": 0,
         "action": "Click",

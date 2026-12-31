@@ -108,15 +108,15 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    279,
-                    295,
-                    310,
-                    40
+                    240,
+                    290,
+                    440,
+                    60
                 ],
                 "expected": [
                     "理智不足",
-                    "Insufficient Sanity",
-                    "이성\\s*부족"
+                    "이성\\s*부족",
+                    "(?i)Insufficient\\s*Sanity"
                 ]
             }
         },
@@ -654,8 +654,8 @@
         ],
         "expected": [
             "消耗",
-            "Cost",
-            "소모"
+            "소모",
+            "(?i)Spend"
         ],
         "action": "Click",
         "next": [

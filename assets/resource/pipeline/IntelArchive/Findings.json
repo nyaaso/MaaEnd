@@ -31,7 +31,8 @@
         ],
         "expected": [
             "纸质记录",
-            "문서\\s*기록"
+            "문서\\s*기록",
+            "(?i)Manuscripts"
         ],
         "pre_delay": 0,
         "action": "Click",
@@ -92,7 +93,8 @@
         ],
         "expected": [
             "电子档案",
-            "전자\\s*파일"
+            "전자\\s*파일",
+            "(?i)E-Files"
         ],
         "pre_delay": 0,
         "action": "Click",
@@ -153,7 +155,8 @@
         ],
         "expected": [
             "藏品",
-            "소장품"
+            "소장품",
+            "(?i)Peculiars"
         ],
         "pre_delay": 0,
         "action": "Click",

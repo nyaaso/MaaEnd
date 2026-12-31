@@ -44,14 +44,13 @@
                 "expected": [
                     "制造舱",
                     "製造艙",
-                    "(?i)Manufacturing\\s*Cabin",
                     "製造室",
                     "培养舱",
                     "培養艙",
-                    "(?i)Growth\\s*Chamber",
-                    "培養室",
                     "제조실",
-                    "재배실"
+                    "재배실",
+                    "培養室",
+                    "(?i)Products\\s*claimed"
                 ]
             }
         },
@@ -152,7 +151,8 @@
                     "會客室",
                     "(?i)Reception\\s*Room",
                     "応接室",
-                    "응접실"
+                    "응접실",
+                    "(?i)Clue\\(?s\\)?\\s*Added"
                 ]
             }
         },

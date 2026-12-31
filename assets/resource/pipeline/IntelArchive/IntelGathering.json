@@ -57,7 +57,8 @@
         ],
         "expected": [
             "事件调查",
-            "사건\\s*조사"
+            "사건\\s*조사",
+            "(?i)Incident\\s*Investigation"
         ],
         "pre_wait_freezes": 100,
         "pre_delay": 0,

@@ -917,7 +917,8 @@
                         ],
                         "expected": [
                             "寻访",
-                            "헤드헌팅"
+                            "헤드헌팅",
+                            "(?i)^Headhunt$"
                         ]
                     }
                 }
@@ -3476,7 +3477,7 @@
                 "expected": [
                     "行动手册",
                     "行動手冊",
-                    "(?i)Operational\\s*Manual",
+                    "(?i)^Operational(?:\\s*Manual)?$",
                     "案内所",
                     "작전\\s*매뉴얼"
                 ]

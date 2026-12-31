@@ -30,7 +30,8 @@
         ],
         "expected": [
             "中枢档案",
-            "중추\\s*파일"
+            "중추\\s*파일",
+            "(?i)Nexus\\s*Files"
         ],
         "action": "Click",
         "post_wait_freezes": {
@@ -88,7 +89,8 @@
         ],
         "expected": [
             "调查报告",
-            "조사\\s*보고서"
+            "조사\\s*보고서",
+            "(?i)Reports"
         ],
         "action": "Click",
         "post_wait_freezes": 100,

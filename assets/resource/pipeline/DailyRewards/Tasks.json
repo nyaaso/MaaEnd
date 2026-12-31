@@ -172,8 +172,10 @@
                     "今日活跃度已达上限",
                     "今日活躍度已達上限",
                     "(?i)Daily\\s*Activity\\s*Points\\s*Maxed",
-                    "上限到達",
-                    "오늘\\s*활약도\\s*최대치\\s*도달"
+                    "오늘\\s*활약도\\s*최대치\\s*도달",
+                    // English client capture (MaaEnd v3.7.0): "Daily activity maxed".
+                    "(?i)Daily\\s*activity\\s*maxed",
+                    "上限到達"
                 ]
             }
         },
@@ -197,6 +199,8 @@
                     "今日活跃度已达上限",
                     "今日活躍度已達上限",
                     "(?i)Daily\\s*Activity\\s*Points\\s*Maxed",
+                    // English client capture (MaaEnd v3.7.0): "Daily activity maxed".
+                    "(?i)Daily\\s*activity\\s*maxed",
                     "上限到達",
                     // 完整原文：
                     // 通行证等级提升，可前往查看奖励
